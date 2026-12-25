@@ -69,7 +69,8 @@ h1,h2,h3{font-family:"Baloo 2",Mukta,sans-serif;line-height:1.2;margin:0}h2{font
 /* ===== FILL THESE BEFORE SHARING ===== */
 const ENDPOINT = 'https://script.google.com/macros/s/AKfycbyDF2rFcQWtZlZeeyXrNVtUUsPA0bNKMJKwzpD1Lwt2NC2UkSu_3APA2h6B8oGbVFhUdA/exec';   // Google Apps Script web app URL, ends with /exec
 const WHATSAPP = '919560514967';   // your number with country code, digits only
-const OWNER    = 'Ajay Singh';   // your name, shown in the footer
+const OWNER    = 'Ajay Singh';   // your name in English, shown in the footer
+const OWNER_HI = 'अजय सिंह';     // your name in Hindi, shown when the page is in Hindi
 /* ===================================== */
 {
 const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)];
@@ -129,7 +130,7 @@ $('f').onsubmit=async e=>{
  busy=false;$('send').disabled=false;
 };
 $('test').hidden=!!ENDPOINT;
-if(OWNER)$('who').textContent='· '+OWNER;
+if(OWNER){const s=document.createElement('span');s.dataset.en=OWNER;s.dataset.hi=OWNER_HI||OWNER;s.textContent=s.dataset.hi;$('who').append('· ',s)}
 if(WHATSAPP){const a=document.createElement('a');a.href='https://wa.me/'+WHATSAPP;a.textContent='WhatsApp: +'+WHATSAPP;$('who').append(' · ',a)}
 draw();
 let seen;try{seen=sessionStorage.seen;sessionStorage.seen=1}catch{}
