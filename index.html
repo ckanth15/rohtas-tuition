@@ -1,70 +1,147 @@
 <!DOCTYPE html>
-<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#1d4ed8">
 <title>बिहार ट्यूशन</title>
-<meta name="description" content="रोहतास के छात्रों और शिक्षकों को जोड़ने की पहल। छात्र और शिक्षक यहाँ मुफ़्त में नाम दर्ज करें।">
+<meta name="description" content="बिहार ट्यूशन: अपने इलाके के ग्रेजुएट और ट्यूटर से पढ़ें। रोहतास से शुरुआत। छात्र और शिक्षक मुफ़्त में नाम दर्ज करें।">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&display=swap">
 <style>
-:root{--green:#14532d;--rice:#f8c93c;--red:#b92d1c;--ink:#17251b;--line:#b9c9b5;--pale:#eef5e6}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Mukta,"Noto Sans Devanagari",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Baloo 2",Mukta,sans-serif;line-height:1.2;margin:0}h2{font-size:clamp(26px,4vw,36px)}h3{font-size:21px}p{margin:6px 0}
-.wrap{max-width:1080px;margin:auto;padding:0 16px}.band{padding:40px 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 22px;border:0;border-radius:10px;background:var(--red);color:#fff;font:700 18px Mukta,sans-serif;text-decoration:none;cursor:pointer}
-.btn.b{background:#fff;color:var(--green)}
-:focus-visible{outline:3px solid #1b66d1;outline-offset:2px}[hidden]{display:none!important}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--blue:#1d4ed8;--blue-d:#1e3a8a;--blue-50:#eff6ff;--blue-100:#dbeafe;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--bg:#f8fafc;--ok:#15803d;--bad:#b91c1c;--r:16px;--sh:0 1px 2px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.08)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:800;letter-spacing:-.01em}h2{font-size:clamp(26px,4vw,36px)}h3{font-size:20px;font-weight:700}p{margin:6px 0}
+a{color:var(--blue)}.wrap{max-width:1120px;margin:auto;padding:0 20px}.band{padding:64px 0}
+.eyebrow{display:inline-block;font-weight:700;font-size:14px;color:var(--blue);background:var(--blue-50);border:1px solid var(--blue-100);padding:3px 12px;border-radius:999px;margin-bottom:12px}
+.lead{color:var(--muted);font-size:18px;max-width:56ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 24px;border:2px solid var(--blue);border-radius:12px;background:var(--blue);color:#fff;font:700 18px Mukta,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s,box-shadow .15s,transform .15s;box-shadow:0 6px 16px rgba(29,78,216,.25)}
+.btn:hover{background:var(--blue-d);border-color:var(--blue-d)}.btn:active{transform:translateY(1px)}
+.btn.b{background:#fff;color:var(--blue);box-shadow:none}.btn.b:hover{background:var(--blue-50)}
+.btn:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style></head><body>
 <style>
-.hero{background:var(--rice)}.bar{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px}.bar b{font:700 22px "Baloo 2",Mukta,sans-serif}
-#lang{min-height:44px;border:2px solid var(--ink);background:none;border-radius:10px;padding:4px 14px;font:600 16px Mukta,sans-serif;color:var(--ink);cursor:pointer}
-.hero h1{font-size:clamp(34px,6vw,54px);line-height:1.12;max-width:17ch}.hero p{max-width:52ch;font-size:19px}
-.hero svg{display:block;width:100%;height:clamp(150px,24vw,270px);margin-top:4px}
-.go{background:var(--green);padding:18px 0}.go .wrap{display:flex;flex-wrap:wrap;gap:12px}.go .btn{flex:1 1 240px}
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.5) blur(8px);-webkit-backdrop-filter:saturate(1.5) blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#2563eb,#1e40af);color:#fff;display:grid;place-items:center;font-weight:800;font-size:22px;flex:none}
+.brand b{display:block;font-size:20px;line-height:1.1}.brand small{display:block;color:var(--muted);font-size:13px;line-height:1.2}
+#lang{min-height:44px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:4px 16px;font:600 16px Mukta,sans-serif;color:var(--ink);cursor:pointer}
+#lang:hover{border-color:var(--blue);color:var(--blue)}
+.hero{background:radial-gradient(1200px 500px at 85% -10%,var(--blue-100),transparent 60%),linear-gradient(#fff,var(--bg));padding:56px 0 64px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.12;margin-bottom:12px}.hero h1 span{color:var(--blue)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.cta .btn{flex:1 1 230px}
+.chips{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;padding:0;list-style:none;color:var(--muted);font-weight:600;font-size:15px}
+.chips li::before{content:"✓";display:inline-grid;place-items:center;width:20px;height:20px;margin-right:6px;border-radius:50%;background:#dcfce7;color:var(--ok);font-size:12px;font-weight:800}
+.mock{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh);padding:20px}
+.mock::after{content:"";position:absolute;inset:auto -14px -14px auto;width:120px;height:120px;border-radius:24px;background:var(--blue-100);z-index:-1}
+.mrow{display:flex;align-items:center;gap:12px;padding:12px;border-radius:12px;background:var(--bg)}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;flex:none}
+.mrow b{display:block;font-size:16px}.mrow small{color:var(--muted);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.tag{font-size:12px;font-weight:700;background:var(--blue-50);color:var(--blue);border-radius:999px;padding:1px 10px}
+.link{display:flex;align-items:center;gap:8px;margin:10px 6px;color:var(--ok);font-weight:700;font-size:14px}
+.link::before{content:"";flex:1;height:2px;background:repeating-linear-gradient(90deg,#86efac 0 6px,transparent 6px 12px)}
+.link::after{content:"";flex:1;height:2px;background:repeating-linear-gradient(90deg,#86efac 0 6px,transparent 6px 12px)}
+.badge{position:absolute;top:-14px;left:20px;background:var(--ok);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:2px 12px;box-shadow:0 4px 10px rgba(21,128,61,.3)}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.wm{position:absolute;z-index:-1;pointer-events:none;color:var(--blue)}
+.wm-icons{inset:0;width:100%;height:100%;opacity:.07}
+@media(max-width:860px){.wm-icons{display:none}}
+.side{display:flex;flex-direction:column;gap:22px}
+.vet{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh);padding:18px 20px}
+.vet b{display:block;font-size:18px}.vet small{display:block;color:var(--muted);font-size:14px;margin-bottom:10px}
+.vet ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+.vet li{font-weight:600;color:var(--muted);font-size:15px}.vet li::before{content:"✓";display:inline-grid;place-items:center;width:22px;height:22px;margin-right:8px;border-radius:50%;background:#dcfce7;color:var(--ok);font-size:12px;font-weight:800}
+@media(max-width:860px){.side{max-width:440px}}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr);gap:40px}.hero{padding:36px 0 48px}.mock{max-width:440px}}
 </style>
-<header class="hero"><div class="wrap bar"><b data-en="Bihar Tuition">बिहार ट्यूशन</b><button id="lang" type="button">English</button></div>
-<div class="wrap"><h1 data-en="Learn from a teacher in your own area">अपने इलाके के शिक्षक से पढ़ें</h1>
-<p data-en="We are connecting students in Rohtas who need help with local graduates and tutors who can teach. Add your name free.">रोहतास में जिन छात्रों को पढ़ाई में मदद चाहिए, उन्हें हम यहीं के ग्रेजुएट और ट्यूटर से जोड़ रहे हैं। नाम दर्ज करना मुफ़्त है।</p></div>
-<svg viewBox="0 0 1200 270" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<circle cx="930" cy="95" r="52" fill="#fff3c0"/>
-<path d="M0 150Q120 60 230 105L300 88Q420 70 520 130Q640 60 760 118Q900 95 1010 60Q1110 60 1200 120V270H0Z" fill="#b98a3c"/>
-<path d="M0 185Q200 110 400 160T800 150T1200 165V270H0Z" fill="#6f8f3a"/>
-<path d="M0 205Q300 170 620 195T1200 185V270H0Z" fill="#2f7a3c"/>
-<path d="M560 196Q700 205 640 225T820 270H1010Q760 235 760 215T640 194Z" fill="#8fd0dd"/>
-<g stroke="#1d5f31" stroke-width="4" stroke-linecap="round"><path d="M20 226H430M0 246H480M900 214H1190M960 234H1200M1040 254H1200"/></g>
-<path d="M300 236Q312 180 304 130H326Q322 185 338 236Z" fill="#5c3b20"/><path d="M215 120Q205 70 262 66Q285 28 335 46Q395 34 402 82Q440 112 398 138Q330 160 262 146Q220 148 215 120Z" fill="#14532d"/><path d="M262 66Q285 28 335 46Q395 34 402 82Q340 60 262 66Z" fill="#2f7a3c"/>
-<g><path d="M392 236L404 160M508 236L496 160" stroke="#5c3b20" stroke-width="7"/><rect x="388" y="150" width="124" height="62" rx="4" fill="#5c3b20"/><rect x="395" y="157" width="110" height="48" fill="#17352a"/><text x="450" y="190" text-anchor="middle" font-family="Mukta,sans-serif" font-size="27" font-weight="700" fill="#fff">अ + ब</text></g>
-<g><circle cx="548" cy="172" r="12" fill="#7a4a2a"/><path d="M534 240Q532 186 548 186T562 240Z" fill="#b92d1c"/><path d="M540 196L516 186" stroke="#7a4a2a" stroke-width="6" stroke-linecap="round"/></g>
-<g><circle cx="432" cy="232" r="10" fill="#7a4a2a"/><path d="M416 264Q418 242 432 242T448 264Z" fill="#fff"/><circle cx="474" cy="236" r="10" fill="#7a4a2a"/><path d="M458 268Q460 246 474 246T490 268Z" fill="#1b66a8"/><circle cx="516" cy="234" r="10" fill="#7a4a2a"/><path d="M500 266Q502 244 516 244T532 266Z" fill="#f8c93c"/></g>
-</svg></header>
-<div class="go"><div class="wrap"><a class="btn" href="#form" data-role="student" data-en="My child needs a teacher">मुझे बच्चे के लिए शिक्षक चाहिए</a><a class="btn b" href="#form" data-role="teacher" data-en="I want to teach">मैं पढ़ाना चाहता/चाहती हूँ</a></div></div>
-<style>.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:18px}.how div{border-top:4px solid var(--green);padding-top:12px}@media(max-width:700px){.how{grid-template-columns:minmax(0,1fr);gap:16px}}</style>
-<main><section class="band"><div class="wrap"><h2 data-en="How it will work">यह कैसे चलेगा</h2><div class="how">
-<div><h3 data-en="Add your name">नाम दर्ज करें</h3><p data-en="Tell us the class, subject and block. It takes about a minute.">कक्षा, विषय और प्रखंड बताइए। करीब एक मिनट लगेगा।</p></div>
-<div><h3 data-en="We contact you">हम संपर्क करेंगे</h3><p data-en="We are still counting how many students and teachers there are. If there is a match, we will message you on WhatsApp.">अभी हम देख रहे हैं कि कितने छात्र और शिक्षक हैं। सही जोड़ी मिली, तो WhatsApp पर बताएँगे।</p></div>
-<div><h3 data-en="Free first class">पहली क्लास मुफ़्त</h3><p data-en="If you like it, continue. The fee will be low at first and go directly to the teacher.">पसंद आए तो आगे पढ़ें। शुरू में फीस कम होगी और सीधे शिक्षक को मिलेगी।</p></div></div></div></section>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#"><span class="logo" aria-hidden="true">ब</span><span><b data-en="Bihar Tuition">बिहार ट्यूशन</b><small data-en="Starting in Rohtas">रोहतास से शुरुआत</small></span></a>
+<button id="lang" type="button">English</button></div></header>
+<section class="hero"><svg class="wm wm-icons" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g transform="translate(60 70)"><path d="M0 10l30-10 30 10-30 10z"/><path d="M12 14v12q18 10 36 0V14"/><path d="M60 10v18"/></g>
+<g transform="translate(560 40)"><path d="M0 4q15-8 30 0v40q-15-8-30 0zM30 4q15-8 30 0v40q-15-8-30 0z"/></g>
+<g transform="translate(1100 90)"><path d="M0 40L35 5l8 8L8 48H0z"/></g>
+<text x="420" y="560" font-size="46" font-weight="800" fill="currentColor" stroke="none" font-family="Mukta,sans-serif">अ आ</text>
+<text x="1020" y="540" font-size="40" font-weight="800" fill="currentColor" stroke="none" font-family="Mukta,sans-serif">2+3</text>
+<g transform="translate(40 470)"><circle cx="22" cy="22" r="22"/><path d="M22 8v14l10 6"/></g>
+<text x="760" y="170" font-size="40" font-weight="800" fill="currentColor" stroke="none" font-family="Mukta,sans-serif">ABC</text>
+</svg><div class="wrap hgrid"><div>
+<span class="eyebrow" data-en="Free registration · Rohtas, Bihar">मुफ़्त रजिस्ट्रेशन · रोहतास, बिहार</span>
+<h1 data-en="Learn from a teacher in your own area">अपने इलाके के शिक्षक से पढ़ें</h1>
+<p class="lead" data-en="We are connecting students in Rohtas who need help with local graduates and tutors who can teach. Add your name free.">रोहतास में जिन छात्रों को पढ़ाई में मदद चाहिए, उन्हें हम यहीं के ग्रेजुएट और ट्यूटर से जोड़ रहे हैं। नाम दर्ज करना मुफ़्त है।</p>
+<div class="cta"><a class="btn" href="#form" data-role="student" data-en="My child needs a teacher">मुझे बच्चे के लिए शिक्षक चाहिए</a><a class="btn b" href="#form" data-role="teacher" data-en="I want to teach">मैं पढ़ाना चाहता/चाहती हूँ</a></div>
+<ul class="chips"><li data-en="Free to register">नाम दर्ज करना मुफ़्त</li><li data-en="First class free">पहली क्लास मुफ़्त</li><li data-en="Fee goes straight to the teacher">फीस सीधे शिक्षक को</li></ul>
+</div>
+<div class="side"><div class="mock" aria-hidden="true"><span class="badge" data-en="Example">उदाहरण</span>
+<div class="mrow"><span class="av" style="background:#f59e0b">छा</span><div><b data-en="Student, Class 9">छात्र, कक्षा 9</b><div class="tags"><span class="tag" data-en="Maths">गणित</span><span class="tag" data-en="Sasaram">सासाराम</span></div></div></div>
+<div class="link" data-en="Match">जोड़ी</div>
+<div class="mrow"><span class="av" style="background:var(--blue)">शि</span><div><b data-en="Teacher, B.Sc graduate">शिक्षक, B.Sc ग्रेजुएट</b><div class="tags"><span class="tag" data-en="Maths">गणित</span><span class="tag" data-en="Online or in person">ऑनलाइन या आमने-सामने</span></div></div></div>
+</div><div class="vet"><b data-en="Every teacher is checked">हर शिक्षक की जाँच</b><small data-en="Before anyone starts teaching">पढ़ाना शुरू करने से पहले</small>
+<ul><li data-en="ID check">पहचान पत्र जाँच</li><li data-en="Degree check">डिग्री जाँच</li><li data-en="Subject test">विषय का टेस्ट</li><li data-en="Trial class">ट्रायल क्लास</li></ul></div></div>
+</div></section>
 <style>
-#form{background:var(--pale)}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}.tabs button{min-height:52px;border:2px solid var(--green);background:#fff;color:var(--green);border-radius:10px;font:700 18px Mukta,sans-serif;cursor:pointer}.tabs [aria-pressed=true]{background:var(--green);color:#fff}
-#f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#f label{font-weight:600}#f input:not([type=checkbox]),#f select{display:block;width:100%;min-height:50px;margin-top:4px;padding:6px 12px;border:1px solid #7d927c;border-radius:8px;background:#fff;color:var(--ink);font:17px Mukta,sans-serif}
-#f .full{grid-column:1/-1}.ok{display:flex;gap:12px;align-items:flex-start}.ok input{width:24px;height:24px;flex:none}.hp{position:absolute;left:-9999px}
-#msg{font-weight:700;margin:0}#msg.bad{color:var(--red)}#test{background:#fff;border:2px dashed var(--red);padding:10px 14px;border-radius:8px}
-@media(max-width:640px){#f{grid-template-columns:minmax(0,1fr)}}
+.howband{position:relative;isolation:isolate;overflow:hidden}
+.scene{position:absolute;z-index:-1;right:max(20px,calc((100vw - 1120px)/2));top:24px;width:360px;color:var(--blue);opacity:.12;pointer-events:none}
+@media(max-width:900px){.scene{display:none}}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:var(--sh)}
+.num{width:40px;height:40px;border-radius:12px;background:var(--blue-50);color:var(--blue);display:grid;place-items:center;font-weight:800;font-size:20px;margin-bottom:14px}
+.card p{color:var(--muted)}
+@media(max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="form"><div class="wrap"><h2 data-en="Register free">मुफ़्त में नाम दर्ज करें</h2>
+<main><section class="band howband"><svg class="scene" viewBox="0 0 600 360" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="40" y="40" width="190" height="120" rx="10"/><path d="M75 85h60M75 115h110M160 85h35"/><path d="M110 160l-20 60M160 160l20 60"/>
+<circle cx="300" cy="95" r="28"/><path d="M262 250v-80q0-35 38-35t38 35v80"/><path d="M270 165l-50-55"/><path d="M330 170l25 45"/>
+<path d="M200 250h380"/><path d="M230 250v80M550 250v80"/>
+<circle cx="470" cy="150" r="24"/><path d="M438 250v-40q0-30 32-30t32 30v40"/>
+<path d="M415 238l40-14 40 14v8l-40-12-40 12z"/><path d="M455 224v22"/>
+<path d="M520 232l35-42"/><path d="M552 186l9-10 6 5-9 10z"/>
+</svg><div class="wrap"><span class="eyebrow" data-en="Simple steps">आसान तरीका</span><h2 data-en="How it will work">यह कैसे चलेगा</h2><div class="how">
+<div class="card"><div class="num">1</div><h3 data-en="Add your name">नाम दर्ज करें</h3><p data-en="Tell us the class, subject and block. It takes about a minute.">कक्षा, विषय और प्रखंड बताइए। करीब एक मिनट लगेगा।</p></div>
+<div class="card"><div class="num">2</div><h3 data-en="We contact you">हम संपर्क करेंगे</h3><p data-en="We are still counting how many students and teachers there are. If there is a match, we will message you on WhatsApp.">अभी हम देख रहे हैं कि कितने छात्र और शिक्षक हैं। सही जोड़ी मिली, तो WhatsApp पर बताएँगे।</p></div>
+<div class="card"><div class="num">3</div><h3 data-en="Free first class">पहली क्लास मुफ़्त</h3><p data-en="If you like it, continue. The fee will be low at first and go directly to the teacher.">पसंद आए तो आगे पढ़ें। शुरू में फीस कम होगी और सीधे शिक्षक को मिलेगी।</p></div></div></div></section>
+<style>
+#form{scroll-margin-top:64px;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fcard{max-width:820px;margin:24px auto 0;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh);padding:28px}
+.fhead{text-align:center}.fhead .lead{margin:6px auto 0}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 22px;padding:6px;background:var(--bg);border:1px solid var(--line);border-radius:14px}
+.tabs button{min-height:48px;border:0;background:transparent;color:var(--muted);border-radius:10px;font:700 17px Mukta,sans-serif;cursor:pointer}
+.tabs [aria-pressed=true]{background:#fff;color:var(--blue);box-shadow:0 1px 3px rgba(15,23,42,.12)}
+#f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}#f label{font-weight:600;font-size:16px}
+#f input:not([type=checkbox]),#f select{display:block;width:100%;min-height:50px;margin-top:6px;padding:8px 14px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:var(--ink);font:17px Mukta,sans-serif;transition:border-color .15s,box-shadow .15s}
+#f input:not([type=checkbox]):focus,#f select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px var(--blue-100)}
+#f .full{grid-column:1/-1}.ok{display:flex;gap:12px;align-items:flex-start;font-weight:500!important;color:var(--muted);background:var(--bg);border-radius:12px;padding:12px 14px}.ok input{width:22px;height:22px;flex:none;margin-top:3px;accent-color:var(--blue)}.hp{position:absolute;left:-9999px}
+#msg{font-weight:700;margin:0;text-align:center}#msg.bad{color:var(--bad)}
+#test{background:#fef2f2;border:1px dashed var(--bad);color:var(--bad);padding:10px 14px;border-radius:10px;margin:0 0 16px}
+#done{text-align:center;padding:12px 0}#done .tick{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;background:#dcfce7;color:var(--ok);display:grid;place-items:center;font-size:34px;font-weight:800}
+#done .cta{justify-content:center}
+@media(max-width:640px){#f{grid-template-columns:minmax(0,1fr)}.fcard{padding:20px 16px}.band{padding:48px 0}}
+</style>
+<section class="band" id="form"><div class="wrap"><div class="fhead"><span class="eyebrow" data-en="Takes 1 minute">1 मिनट लगेगा</span><h2 data-en="Register free">मुफ़्त में नाम दर्ज करें</h2><p class="lead" data-en="Parents, or students aged 18 or over, can register.">अभिभावक, या 18 साल या उससे बड़े छात्र, नाम दर्ज कर सकते हैं।</p></div>
+<div class="fcard">
 <p id="test" hidden data-en="Test mode: replies are not being saved yet. Set ENDPOINT in the page before sharing it.">टेस्ट मोड: जवाब अभी सेव नहीं हो रहे हैं। पेज शेयर करने से पहले ENDPOINT भरें।</p>
 <div class="tabs"><button type="button" data-role="student" data-en="Student">छात्र</button><button type="button" data-role="teacher" data-en="Teacher">शिक्षक</button></div>
 <form id="f"><div id="fields" style="display:contents"></div>
 <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
 <label class="ok full"><input type="checkbox" id="consent" required><span id="ctext"></span></label>
 <button class="btn full" id="send" data-en="Send">भेजें</button><p id="msg" class="full" role="status"></p></form>
-<div id="done" hidden><h3 data-en="Thank you! Your name is registered.">धन्यवाद! आपका नाम दर्ज हो गया।</h3><p data-en="Please share this page with one more family or teacher.">यह पेज एक और परिवार या शिक्षक को भेजें।</p><a class="btn" id="share" target="_blank" rel="noopener" data-en="Share on WhatsApp">WhatsApp पर भेजें</a> <button class="btn b" id="again" type="button" data-en="Add another">एक और नाम जोड़ें</button></div></div></section>
-<style>.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px;margin-top:16px}@media(max-width:700px){.qa{grid-template-columns:minmax(0,1fr)}}footer{background:var(--green);color:#fff;padding:22px 0}footer a{color:#fff;font-weight:700}</style>
-<section class="band"><div class="wrap"><h2 data-en="Common questions">आम सवाल</h2><div class="qa">
-<div><h3 data-en="Do I have to pay now?">क्या अभी पैसे देने हैं?</h3><p data-en="No. Registering is free. Do not pay anyone who asks for a registration fee in our name.">नहीं। नाम दर्ज करना मुफ़्त है। हमारे नाम पर कोई रजिस्ट्रेशन फीस माँगे, तो न दें।</p></div>
-<div><h3 data-en="Is a class guaranteed?">क्या क्लास पक्की है?</h3><p data-en="Not yet. We will start only where there are enough students and teachers.">अभी नहीं। जहाँ पर्याप्त छात्र और शिक्षक मिलेंगे, वहीं शुरू करेंगे।</p></div>
-<div><h3 data-en="How will teachers be chosen?">शिक्षक कैसे चुने जाएँगे?</h3><p data-en="We plan to check ID and degree, and hold a subject test and a trial class before a teacher starts.">शुरू करने से पहले पहचान पत्र और डिग्री देखने, विषय का टेस्ट और एक ट्रायल क्लास लेने की योजना है।</p></div>
-<div><h3 data-en="What happens to my number?">मेरे नंबर का क्या होगा?</h3><p data-en="It is used only to contact you about tuition. We will not sell it. Ask us at any time and we will delete it.">सिर्फ़ ट्यूशन के बारे में संपर्क के लिए। हम इसे बेचेंगे नहीं। आप कहेंगे, तो हटा देंगे।</p></div></div></div></section></main>
-<footer><div class="wrap"><span data-en="Bihar Tuition">बिहार ट्यूशन</span> <span id="who"></span></div></footer>
+<div id="done" hidden><div class="tick" aria-hidden="true">✓</div><h3 data-en="Thank you! Your name is registered.">धन्यवाद! आपका नाम दर्ज हो गया।</h3><p data-en="Please share this page with one more family or teacher.">यह पेज एक और परिवार या शिक्षक को भेजें।</p><div class="cta"><a class="btn" id="share" target="_blank" rel="noopener" data-en="Share on WhatsApp">WhatsApp पर भेजें</a><button class="btn b" id="again" type="button" data-en="Add another">एक और नाम जोड़ें</button></div></div>
+</div></div></section>
+<style>
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}.qa .card{box-shadow:none}
+@media(max-width:760px){.qa{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--ink);color:#cbd5e1;padding:32px 0}footer .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+footer .fb{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700}footer a{color:#fff;font-weight:700}
+</style>
+<section class="band"><div class="wrap"><span class="eyebrow" data-en="FAQ">सवाल-जवाब</span><h2 data-en="Common questions">आम सवाल</h2><div class="qa">
+<div class="card"><h3 data-en="Do I have to pay now?">क्या अभी पैसे देने हैं?</h3><p data-en="No. Registering is free. Do not pay anyone who asks for a registration fee in our name.">नहीं। नाम दर्ज करना मुफ़्त है। हमारे नाम पर कोई रजिस्ट्रेशन फीस माँगे, तो न दें।</p></div>
+<div class="card"><h3 data-en="Is a class guaranteed?">क्या क्लास पक्की है?</h3><p data-en="Not yet. We will start only where there are enough students and teachers.">अभी नहीं। जहाँ पर्याप्त छात्र और शिक्षक मिलेंगे, वहीं शुरू करेंगे।</p></div>
+<div class="card"><h3 data-en="How will teachers be chosen?">शिक्षक कैसे चुने जाएँगे?</h3><p data-en="We plan to check ID and degree, and hold a subject test and a trial class before a teacher starts.">शुरू करने से पहले पहचान पत्र और डिग्री देखने, विषय का टेस्ट और एक ट्रायल क्लास लेने की योजना है।</p></div>
+<div class="card"><h3 data-en="What happens to my number?">मेरे नंबर का क्या होगा?</h3><p data-en="It is used only to contact you about tuition. We will not sell it. Ask us at any time and we will delete it.">सिर्फ़ ट्यूशन के बारे में संपर्क के लिए। हम इसे बेचेंगे नहीं। आप कहेंगे, तो हटा देंगे।</p></div></div></div></section></main>
+<footer><div class="wrap"><span class="fb"><span class="logo" aria-hidden="true">ब</span><span data-en="Bihar Tuition">बिहार ट्यूशन</span></span><span id="who"></span></div></footer>
 <script>
 /* ===== FILL THESE BEFORE SHARING ===== */
 const ENDPOINT = 'https://script.google.com/macros/s/AKfycbyDF2rFcQWtZlZeeyXrNVtUUsPA0bNKMJKwzpD1Lwt2NC2UkSu_3APA2h6B8oGbVFhUdA/exec';   // Google Apps Script web app URL, ends with /exec
@@ -102,6 +179,7 @@ function draw(){
  const old={};all('#fields input,#fields select').forEach(e=>old[e.name]=e.value);
  document.documentElement.lang=lang;all('[data-en]').forEach(e=>e.textContent=e.dataset[lang]);$('lang').textContent=lang==='hi'?'English':'हिंदी';
  all('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.role===role));
+ all('.cta [data-role]').forEach(b=>b.classList.toggle('b',b.dataset.role!==role));
  $('ctext').textContent=t(role==='student'?'cs':'ct');
  $('fields').replaceChildren(...F[role].map(([k,en,hi,opts])=>{
   const l=document.createElement('label');l.textContent=lang==='en'?en:hi;
@@ -137,3 +215,4 @@ let seen;try{seen=sessionStorage.seen;sessionStorage.seen=1}catch{}
 if(ENDPOINT&&!seen)post({type:'visit',src}).catch(()=>{});
 }
 </script></body></html>
+</body></html>
